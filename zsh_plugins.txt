@@ -1,0 +1,15 @@
+# Rose Pine theme
+rose-pine/rose-pine-zsh
+
+# Your plugins
+mattmc3/zephyr path:plugins/git
+mattmc3/zephyr path:plugins/macos
+zsh-users/zsh-autosuggestions
+zsh-users/zsh-completions
+zsh-users/zsh-syntax-highlighting
+zsh-users/zsh-history-substring-search
+ohmyzsh/ohmyzsh path:plugins/colored-man-pages
+rupa/z
+
+# Optional: zephyr framework (lightweight alternative to oh-my-zsh)
+mattmc3/zephyr
